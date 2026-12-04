@@ -1,0 +1,338 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1120" width="800" height="1120">
+  <defs>
+    <pattern id="b1" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#000000"/><rect x="0" y="0" width="2" height="2" fill="#ffffff"/><rect x="4" y="4" width="2" height="2" fill="#ffffff"/></pattern>
+    <pattern id="b2" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#000000"/><rect x="0" y="0" width="2" height="2" fill="#ffffff"/><rect x="4" y="0" width="2" height="2" fill="#ffffff"/><rect x="0" y="4" width="2" height="2" fill="#ffffff"/><rect x="4" y="4" width="2" height="2" fill="#ffffff"/></pattern>
+    <pattern id="b3" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#000000"/><rect x="0" y="0" width="2" height="2" fill="#ffffff"/><rect x="4" y="0" width="2" height="2" fill="#ffffff"/><rect x="2" y="2" width="2" height="2" fill="#ffffff"/><rect x="0" y="4" width="2" height="2" fill="#ffffff"/><rect x="4" y="4" width="2" height="2" fill="#ffffff"/><rect x="6" y="6" width="2" height="2" fill="#ffffff"/></pattern>
+    <pattern id="b4" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#000000"/><rect x="0" y="0" width="2" height="2" fill="#ffffff"/><rect x="4" y="0" width="2" height="2" fill="#ffffff"/><rect x="2" y="2" width="2" height="2" fill="#ffffff"/><rect x="6" y="2" width="2" height="2" fill="#ffffff"/><rect x="0" y="4" width="2" height="2" fill="#ffffff"/><rect x="4" y="4" width="2" height="2" fill="#ffffff"/><rect x="2" y="6" width="2" height="2" fill="#ffffff"/><rect x="6" y="6" width="2" height="2" fill="#ffffff"/></pattern>
+    <pattern id="b5" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#000000"/><rect x="0" y="0" width="2" height="2" fill="#ffffff"/><rect x="2" y="0" width="2" height="2" fill="#ffffff"/><rect x="4" y="0" width="2" height="2" fill="#ffffff"/><rect x="2" y="2" width="2" height="2" fill="#ffffff"/><rect x="6" y="2" width="2" height="2" fill="#ffffff"/><rect x="0" y="4" width="2" height="2" fill="#ffffff"/><rect x="4" y="4" width="2" height="2" fill="#ffffff"/><rect x="6" y="4" width="2" height="2" fill="#ffffff"/><rect x="2" y="6" width="2" height="2" fill="#ffffff"/><rect x="6" y="6" width="2" height="2" fill="#ffffff"/></pattern>
+    <pattern id="b6" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#000000"/><rect x="0" y="0" width="2" height="2" fill="#ffffff"/><rect x="2" y="0" width="2" height="2" fill="#ffffff"/><rect x="4" y="0" width="2" height="2" fill="#ffffff"/><rect x="6" y="0" width="2" height="2" fill="#ffffff"/><rect x="2" y="2" width="2" height="2" fill="#ffffff"/><rect x="6" y="2" width="2" height="2" fill="#ffffff"/><rect x="0" y="4" width="2" height="2" fill="#ffffff"/><rect x="2" y="4" width="2" height="2" fill="#ffffff"/><rect x="4" y="4" width="2" height="2" fill="#ffffff"/><rect x="6" y="4" width="2" height="2" fill="#ffffff"/><rect x="2" y="6" width="2" height="2" fill="#ffffff"/><rect x="6" y="6" width="2" height="2" fill="#ffffff"/></pattern>
+    <pattern id="b7" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#000000"/><rect x="0" y="0" width="2" height="2" fill="#ffffff"/><rect x="2" y="0" width="2" height="2" fill="#ffffff"/><rect x="4" y="0" width="2" height="2" fill="#ffffff"/><rect x="6" y="0" width="2" height="2" fill="#ffffff"/><rect x="0" y="2" width="2" height="2" fill="#ffffff"/><rect x="2" y="2" width="2" height="2" fill="#ffffff"/><rect x="6" y="2" width="2" height="2" fill="#ffffff"/><rect x="0" y="4" width="2" height="2" fill="#ffffff"/><rect x="2" y="4" width="2" height="2" fill="#ffffff"/><rect x="4" y="4" width="2" height="2" fill="#ffffff"/><rect x="6" y="4" width="2" height="2" fill="#ffffff"/><rect x="2" y="6" width="2" height="2" fill="#ffffff"/><rect x="4" y="6" width="2" height="2" fill="#ffffff"/><rect x="6" y="6" width="2" height="2" fill="#ffffff"/></pattern>
+    <pattern id="bslash" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#ffffff"/><path d="M0,8 L8,0 M-2,2 L2,-2 M6,10 L10,6" stroke="#000000" stroke-width="1.5"/></pattern>
+    <pattern id="bscan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000000" fill-opacity="0.30"/></pattern>
+    <clipPath id="p2-el"><path d="M 508 874 Q 544 845.0 580 874 Q 544 903.0 508 874 Z"/></clipPath>
+    <clipPath id="p2-er"><path d="M 602 874 Q 638 845.0 674 874 Q 638 903.0 602 874 Z"/></clipPath>
+    <clipPath id="p2-c1"><rect x="44" y="30" width="354" height="324"/></clipPath>
+    <clipPath id="p2-c2"><rect x="414" y="30" width="354" height="324"/></clipPath>
+    <clipPath id="p2-c3"><rect x="44" y="370" width="724" height="320"/></clipPath>
+    <clipPath id="p2-c4"><rect x="44" y="706" width="354" height="372"/></clipPath>
+    <clipPath id="p2-c5"><rect x="414" y="706" width="354" height="372"/></clipPath>
+  </defs>
+
+  <style>
+    @keyframes oct-bob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-10px); } }
+    .oct-b { animation: oct-bob 4.2s steps(6) infinite; }
+
+    @keyframes stk-a { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-5px); } }
+    @keyframes stk-b { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(5px); } }
+    .stk-1 { animation: stk-a 3.8s steps(4) infinite; }
+    .stk-2 { animation: stk-b 4.4s steps(4) infinite; }
+
+    @keyframes finger-creep {
+      0%, 100% { transform: translateX(0px); }
+      48% { transform: translateX(10px); }
+      54% { transform: translateX(6px); }
+    }
+    .fingers { animation: finger-creep 5.5s steps(5) infinite; }
+
+    @keyframes p2-look {
+      0%, 18%  { transform: translateX(0px); }
+      24%, 44% { transform: translateX(-12px); }
+      52%, 72% { transform: translateX(12px); }
+      78%, 100% { transform: translateX(0px); }
+    }
+    .p2-look { animation: p2-look 6.4s steps(4, end) infinite; }
+
+    @keyframes p2-bt { 0%, 52%, 58%, 100% { transform: translateY(0); } 55% { transform: translateY(20px); } }
+    @keyframes p2-bb { 0%, 52%, 58%, 100% { transform: translateY(0); } 55% { transform: translateY(-20px); } }
+    .p2-lt { animation: p2-bt 5.6s steps(2) infinite; }
+    .p2-lb { animation: p2-bb 5.6s steps(2) infinite; }
+
+    @keyframes scan-sweep {
+      0% { transform: translateX(-90px); }
+      100% { transform: translateX(760px); }
+    }
+    .s-bar { animation: scan-sweep 4.6s steps(28) infinite; }
+
+    @keyframes door-eye-blink {
+      0%, 62%, 68%, 100% { transform: scaleY(1); }
+      65% { transform: scaleY(0.1); }
+    }
+    .d-eyes { transform-origin: 221px 842px; animation: door-eye-blink 6.0s steps(2) infinite; }
+  </style>
+
+  
+  <!-- Silent Manga Paper Base -->
+  <rect width="800" height="1120" fill="#ffffff"/>
+  <rect x="6" y="6" width="788" height="1108" fill="none" stroke="#000000" stroke-width="3"/>
+  <!-- 1-Bit Dithered Book Spine Shadow -->
+  <rect x="7" y="7" width="8" height="1106" fill="url(#b3)" opacity="0.9"/>
+  <rect x="15" y="7" width="10" height="1106" fill="url(#b5)" opacity="0.85"/>
+  <rect x="25" y="7" width="10" height="1106" fill="url(#b7)" opacity="0.8"/>
+  <!-- Pure Visual Page Marker (No Text) -->
+  <rect x="738" y="1096" width="8" height="8" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><rect x="752" y="1096" width="8" height="8" fill="#000000" stroke="#000000" stroke-width="1.5"/><rect x="766" y="1096" width="8" height="8" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+
+
+  <!-- PANEL 1: 3D ARTIFACT OCTAHEDRON -->
+  <g clip-path="url(#p2-c1)">
+    <rect x="44" y="30" width="354" height="324" fill="#000000"/>
+    <circle cx="221" cy="192" r="145" fill="url(#b2)"/>
+    <circle cx="221" cy="192" r="118" fill="none" stroke="#ffffff" stroke-width="1.2" stroke-dasharray="4 6"/>
+    <line x1="-589.0" y1="513.0" x2="41.0" y2="268.0" stroke="#ffffff" stroke-width="1.0"/>
+<line x1="-386.5" y1="513.0" x2="86.0" y2="268.0" stroke="#ffffff" stroke-width="1.0"/>
+<line x1="-184.0" y1="513.0" x2="131.0" y2="268.0" stroke="#ffffff" stroke-width="1.0"/>
+<line x1="18.5" y1="513.0" x2="176.0" y2="268.0" stroke="#ffffff" stroke-width="1.0"/>
+<line x1="221.0" y1="513.0" x2="221.0" y2="268.0" stroke="#ffffff" stroke-width="1.0"/>
+<line x1="423.5" y1="513.0" x2="266.0" y2="268.0" stroke="#ffffff" stroke-width="1.0"/>
+<line x1="626.0" y1="513.0" x2="311.0" y2="268.0" stroke="#ffffff" stroke-width="1.0"/>
+<line x1="828.5" y1="513.0" x2="356.0" y2="268.0" stroke="#ffffff" stroke-width="1.0"/>
+<line x1="1031.0" y1="513.0" x2="401.0" y2="268.0" stroke="#ffffff" stroke-width="1.0"/>
+<line x1="-589.0" y1="513.0" x2="1031.0" y2="513.0" stroke="#ffffff" stroke-width="1.0"/>
+<line x1="-290.6" y1="396.9" x2="732.6" y2="396.9" stroke="#ffffff" stroke-width="1.0"/>
+<line x1="-152.8" y1="343.4" x2="594.8" y2="343.4" stroke="#ffffff" stroke-width="1.0"/>
+<line x1="-73.5" y1="312.5" x2="515.5" y2="312.5" stroke="#ffffff" stroke-width="1.0"/>
+<line x1="-22.0" y1="292.5" x2="464.0" y2="292.5" stroke="#ffffff" stroke-width="1.0"/>
+<line x1="14.2" y1="278.4" x2="427.8" y2="278.4" stroke="#ffffff" stroke-width="1.0"/>
+<line x1="41.0" y1="268.0" x2="401.0" y2="268.0" stroke="#ffffff" stroke-width="1.0"/>
+    <g class="oct-b">
+      <polygon points="232.2,55.0 267.4,208.4 140.4,189.7" fill="url(#b3)" stroke="#000000" stroke-width="2.2" stroke-linejoin="bevel" shape-rendering="crispEdges"/>
+<polygon points="206.9,336.4 140.4,189.7 267.4,208.4" fill="url(#b5)" stroke="#000000" stroke-width="2.2" stroke-linejoin="bevel" shape-rendering="crispEdges"/>
+<polygon points="232.2,55.0 330.1,166.3 267.4,208.4" fill="url(#b3)" stroke="#000000" stroke-width="2.2" stroke-linejoin="bevel" shape-rendering="crispEdges"/>
+<polygon points="232.2,55.0 140.4,189.7 146.8,134.0" fill="url(#b1)" stroke="#000000" stroke-width="2.2" stroke-linejoin="bevel" shape-rendering="crispEdges"/>
+<polygon points="206.9,336.4 267.4,208.4 330.1,166.3" fill="url(#b6)" stroke="#000000" stroke-width="2.2" stroke-linejoin="bevel" shape-rendering="crispEdges"/>
+      <!-- Tiny vertical slit eye on artifact -->
+      <path d="M 221 164 Q 235 190 221 216 Q 207 190 221 164 Z" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+      <ellipse cx="221" cy="190" rx="3" ry="10" fill="#000000"/>
+    </g>
+  </g>
+  <rect x="44" y="30" width="354" height="324" fill="none" stroke="#000000" stroke-width="4"/>
+
+  <!-- PANEL 2: 3 BRUTALIST 3D MONOLITH PILLARS -->
+  <g clip-path="url(#p2-c2)">
+    <rect x="414" y="30" width="354" height="324" fill="url(#b7)"/>
+    <line x1="711.0" y1="220.0" x2="871.0" y2="220.0" stroke="#000000" stroke-width="0.9"/>
+<line x1="717.6" y1="244.6" x2="865.9" y2="273.3" stroke="#000000" stroke-width="1.9"/>
+<line x1="720.7" y1="267.2" x2="854.1" y2="315.8" stroke="#000000" stroke-width="1.8"/>
+<line x1="717.0" y1="295.7" x2="831.1" y2="364.1" stroke="#000000" stroke-width="1.7"/>
+<line x1="689.1" y1="302.3" x2="805.5" y2="400.0" stroke="#000000" stroke-width="1.6"/>
+<line x1="677.3" y1="326.4" x2="767.3" y2="437.5" stroke="#000000" stroke-width="1.5"/>
+<line x1="664.0" y1="346.4" x2="731.0" y2="462.5" stroke="#000000" stroke-width="1.3"/>
+<line x1="632.4" y1="340.1" x2="682.3" y2="484.7" stroke="#000000" stroke-width="1.2"/>
+<line x1="614.6" y1="353.9" x2="639.6" y2="495.7" stroke="#000000" stroke-width="1.1"/>
+<line x1="588.5" y1="365.0" x2="586.2" y2="500.0" stroke="#000000" stroke-width="1.0"/>
+<line x1="569.1" y1="344.1" x2="542.4" y2="495.7" stroke="#000000" stroke-width="0.9"/>
+<line x1="542.7" y1="346.1" x2="490.8" y2="481.4" stroke="#000000" stroke-width="1.9"/>
+<line x1="519.0" y1="344.7" x2="451.0" y2="462.5" stroke="#000000" stroke-width="1.8"/>
+<line x1="509.0" y1="314.4" x2="407.4" y2="431.4" stroke="#000000" stroke-width="1.7"/>
+<line x1="488.4" y1="306.1" x2="376.5" y2="400.0" stroke="#000000" stroke-width="1.6"/>
+<line x1="466.0" y1="289.4" x2="346.2" y2="355.9" stroke="#000000" stroke-width="1.5"/>
+<line x1="474.5" y1="262.4" x2="327.9" y2="315.8" stroke="#000000" stroke-width="1.3"/>
+<line x1="459.6" y1="240.9" x2="314.5" y2="263.9" stroke="#000000" stroke-width="1.2"/>
+<line x1="449.0" y1="220.0" x2="311.0" y2="220.0" stroke="#000000" stroke-width="1.1"/>
+<line x1="470.2" y1="196.6" x2="316.1" y2="166.7" stroke="#000000" stroke-width="1.0"/>
+<line x1="467.0" y1="174.9" x2="327.9" y2="124.2" stroke="#000000" stroke-width="0.9"/>
+<line x1="470.1" y1="147.4" x2="350.9" y2="75.9" stroke="#000000" stroke-width="1.9"/>
+<line x1="497.5" y1="141.6" x2="376.5" y2="40.0" stroke="#000000" stroke-width="1.8"/>
+<line x1="508.5" y1="118.2" x2="414.7" y2="2.5" stroke="#000000" stroke-width="1.7"/>
+<line x1="521.0" y1="98.8" x2="451.0" y2="-22.5" stroke="#000000" stroke-width="1.6"/>
+<line x1="551.6" y1="105.6" x2="499.7" y2="-44.7" stroke="#000000" stroke-width="1.5"/>
+<line x1="568.4" y1="92.0" x2="542.4" y2="-55.7" stroke="#000000" stroke-width="1.3"/>
+<line x1="593.4" y1="81.0" x2="595.8" y2="-60.0" stroke="#000000" stroke-width="1.2"/>
+<line x1="611.8" y1="101.8" x2="639.6" y2="-55.7" stroke="#000000" stroke-width="1.1"/>
+<line x1="637.2" y1="99.5" x2="691.2" y2="-41.4" stroke="#000000" stroke-width="1.0"/>
+<line x1="660.0" y1="100.5" x2="731.0" y2="-22.5" stroke="#000000" stroke-width="0.9"/>
+<line x1="687.4" y1="109.0" x2="774.6" y2="8.6" stroke="#000000" stroke-width="1.9"/>
+<line x1="689.1" y1="137.7" x2="805.5" y2="40.0" stroke="#000000" stroke-width="1.8"/>
+<line x1="710.8" y1="153.5" x2="835.8" y2="84.1" stroke="#000000" stroke-width="1.7"/>
+<line x1="728.2" y1="170.1" x2="854.1" y2="124.2" stroke="#000000" stroke-width="1.6"/>
+<line x1="716.4" y1="200.1" x2="867.5" y2="176.1" stroke="#000000" stroke-width="1.5"/>
+    <line x1="-229.0" y1="477.4" x2="363.2" y2="287.9" stroke="#000000" stroke-width="1.0"/>
+<line x1="-24.0" y1="477.4" x2="420.2" y2="287.9" stroke="#000000" stroke-width="1.0"/>
+<line x1="181.0" y1="477.4" x2="477.1" y2="287.9" stroke="#000000" stroke-width="1.0"/>
+<line x1="386.0" y1="477.4" x2="534.1" y2="287.9" stroke="#000000" stroke-width="1.0"/>
+<line x1="591.0" y1="477.4" x2="591.0" y2="287.9" stroke="#000000" stroke-width="1.0"/>
+<line x1="796.0" y1="477.4" x2="647.9" y2="287.9" stroke="#000000" stroke-width="1.0"/>
+<line x1="1001.0" y1="477.4" x2="704.9" y2="287.9" stroke="#000000" stroke-width="1.0"/>
+<line x1="1206.0" y1="477.4" x2="761.8" y2="287.9" stroke="#000000" stroke-width="1.0"/>
+<line x1="1411.0" y1="477.4" x2="818.8" y2="287.9" stroke="#000000" stroke-width="1.0"/>
+<line x1="-229.0" y1="477.4" x2="1411.0" y2="477.4" stroke="#000000" stroke-width="1.0"/>
+<line x1="51.5" y1="387.6" x2="1130.5" y2="387.6" stroke="#000000" stroke-width="1.0"/>
+<line x1="189.0" y1="343.6" x2="993.0" y2="343.6" stroke="#000000" stroke-width="1.0"/>
+<line x1="270.7" y1="317.5" x2="911.3" y2="317.5" stroke="#000000" stroke-width="1.0"/>
+<line x1="324.8" y1="300.2" x2="857.2" y2="300.2" stroke="#000000" stroke-width="1.0"/>
+<line x1="363.2" y1="287.9" x2="818.8" y2="287.9" stroke="#000000" stroke-width="1.0"/>
+    <polygon points="457.3,328.1 437.3,329.1 430.5,203.5 448.0,182.2" fill="url(#b5)" stroke="#000000" stroke-width="2.0" stroke-linejoin="bevel" shape-rendering="crispEdges"/>
+<polygon points="457.3,328.1 448.0,182.2 523.9,185.4 537.3,316.2" fill="url(#b2)" stroke="#000000" stroke-width="2.0" stroke-linejoin="bevel" shape-rendering="crispEdges"/><polygon points="592.4,343.2 548.3,341.9 527.5,145.0 563.1,112.0" fill="url(#b5)" stroke="#000000" stroke-width="2.0" stroke-linejoin="bevel" shape-rendering="crispEdges"/>
+<polygon points="592.4,343.2 563.1,112.0 631.7,122.8 664.9,328.3" fill="url(#b2)" stroke="#000000" stroke-width="2.0" stroke-linejoin="bevel" shape-rendering="crispEdges"/><polygon points="762.2,353.1 682.8,349.8 637.4,80.4 696.4,32.7" fill="url(#b5)" stroke="#000000" stroke-width="2.0" stroke-linejoin="bevel" shape-rendering="crispEdges"/>
+<polygon points="762.2,353.1 696.4,32.7 754.7,53.1 821.0,335.2" fill="url(#b2)" stroke="#000000" stroke-width="2.0" stroke-linejoin="bevel" shape-rendering="crispEdges"/>
+  </g>
+  <rect x="414" y="30" width="354" height="324" fill="none" stroke="#000000" stroke-width="4"/>
+
+  <!-- PANEL 3: 6 FLOATING 3D SILENT SURVEILLANCE SCREENS -->
+  <g clip-path="url(#p2-c3)">
+    <rect x="44" y="370" width="724" height="320" fill="#ffffff"/>
+    <rect x="44" y="370" width="724" height="320" fill="url(#b6)"/>
+    <line x1="621.0" y1="530.0" x2="866.0" y2="530.0" stroke="#000000" stroke-width="1.0"/>
+<line x1="628.2" y1="558.0" x2="862.4" y2="587.5" stroke="#000000" stroke-width="2.4"/>
+<line x1="633.6" y1="580.1" x2="855.2" y2="628.9" stroke="#000000" stroke-width="2.3"/>
+<line x1="634.0" y1="611.2" x2="839.4" y2="684.3" stroke="#000000" stroke-width="2.1"/>
+<line x1="608.4" y1="623.6" x2="823.5" y2="723.1" stroke="#000000" stroke-width="2.0"/>
+<line x1="602.7" y1="653.0" x2="796.1" y2="773.8" stroke="#000000" stroke-width="1.8"/>
+<line x1="597.9" y1="675.8" x2="772.2" y2="808.4" stroke="#000000" stroke-width="1.6"/>
+<line x1="564.6" y1="685.4" x2="734.5" y2="852.0" stroke="#000000" stroke-width="1.5"/>
+<line x1="555.5" y1="706.1" x2="703.8" y2="880.6" stroke="#000000" stroke-width="1.3"/>
+<line x1="537.3" y1="730.9" x2="657.6" y2="915.1" stroke="#000000" stroke-width="1.2"/>
+<line x1="509.5" y1="725.3" x2="621.5" y2="936.4" stroke="#000000" stroke-width="1.0"/>
+<line x1="487.5" y1="745.1" x2="569.0" y2="960.2" stroke="#000000" stroke-width="2.4"/>
+<line x1="469.9" y1="760.3" x2="529.1" y2="973.2" stroke="#000000" stroke-width="2.3"/>
+<line x1="437.9" y1="747.7" x2="472.7" y2="985.1" stroke="#000000" stroke-width="2.1"/>
+<line x1="418.4" y1="758.7" x2="430.9" y2="989.3" stroke="#000000" stroke-width="2.0"/>
+<line x1="389.1" y1="767.4" x2="373.3" y2="988.8" stroke="#000000" stroke-width="1.8"/>
+<line x1="370.6" y1="746.1" x2="331.6" y2="983.9" stroke="#000000" stroke-width="1.6"/>
+<line x1="341.3" y1="748.6" x2="275.4" y2="971.1" stroke="#000000" stroke-width="1.5"/>
+<line x1="318.3" y1="750.2" x2="235.7" y2="957.3" stroke="#000000" stroke-width="1.3"/>
+<line x1="300.6" y1="720.8" x2="183.7" y2="932.7" stroke="#000000" stroke-width="1.2"/>
+<line x1="278.6" y1="717.9" x2="147.9" y2="910.7" stroke="#000000" stroke-width="1.0"/>
+<line x1="250.2" y1="707.2" x2="102.3" y2="875.5" stroke="#000000" stroke-width="2.4"/>
+<line x1="248.5" y1="679.2" x2="72.0" y2="846.3" stroke="#000000" stroke-width="2.3"/>
+<line x1="223.8" y1="663.7" x2="35.1" y2="802.1" stroke="#000000" stroke-width="2.1"/>
+<line x1="204.6" y1="651.2" x2="11.8" y2="767.2" stroke="#000000" stroke-width="2.0"/>
+<line x1="208.5" y1="617.4" x2="-14.7" y2="716.0" stroke="#000000" stroke-width="1.8"/>
+<line x1="192.8" y1="601.8" x2="-29.9" y2="676.9" stroke="#000000" stroke-width="1.6"/>
+<line x1="176.6" y1="576.4" x2="-44.9" y2="621.2" stroke="#000000" stroke-width="1.5"/>
+<line x1="192.3" y1="553.2" x2="-51.3" y2="579.7" stroke="#000000" stroke-width="1.3"/>
+<line x1="182.0" y1="526.2" x2="-53.9" y2="522.2" stroke="#000000" stroke-width="1.2"/>
+<line x1="174.4" y1="504.8" x2="-51.3" y2="480.3" stroke="#000000" stroke-width="1.0"/>
+<line x1="170.6" y1="474.0" x2="-41.5" y2="423.5" stroke="#000000" stroke-width="2.4"/>
+<line x1="194.7" y1="458.8" x2="-29.9" y2="383.1" stroke="#000000" stroke-width="2.3"/>
+<line x1="197.1" y1="429.0" x2="-8.1" y2="329.8" stroke="#000000" stroke-width="2.1"/>
+<line x1="199.5" y1="405.8" x2="11.8" y2="292.8" stroke="#000000" stroke-width="2.0"/>
+<line x1="231.6" y1="392.7" x2="44.6" y2="245.4" stroke="#000000" stroke-width="1.8"/>
+<line x1="238.3" y1="371.1" x2="72.0" y2="213.7" stroke="#000000" stroke-width="1.6"/>
+<line x1="253.8" y1="344.5" x2="114.2" y2="174.4" stroke="#000000" stroke-width="1.5"/>
+<line x1="282.0" y1="347.1" x2="147.9" y2="149.3" stroke="#000000" stroke-width="1.3"/>
+<line x1="301.7" y1="325.0" x2="197.5" y2="120.0" stroke="#000000" stroke-width="1.2"/>
+<line x1="317.5" y1="308.0" x2="235.7" y2="102.7" stroke="#000000" stroke-width="1.0"/>
+<line x1="350.8" y1="317.0" x2="290.5" y2="84.7" stroke="#000000" stroke-width="2.4"/>
+<line x1="369.0" y1="304.0" x2="331.6" y2="76.1" stroke="#000000" stroke-width="2.3"/>
+<line x1="397.2" y1="292.2" x2="388.9" y2="70.3" stroke="#000000" stroke-width="2.1"/>
+<line x1="417.9" y1="311.3" x2="430.9" y2="70.7" stroke="#000000" stroke-width="2.0"/>
+<line x1="446.7" y1="305.7" x2="488.1" y2="77.4" stroke="#000000" stroke-width="1.8"/>
+<line x1="469.4" y1="301.6" x2="529.1" y2="86.8" stroke="#000000" stroke-width="1.6"/>
+<line x1="490.1" y1="328.9" x2="583.5" y2="105.6" stroke="#000000" stroke-width="1.5"/>
+<line x1="512.3" y1="329.4" x2="621.5" y2="123.6" stroke="#000000" stroke-width="1.3"/>
+<line x1="541.7" y1="336.9" x2="670.6" y2="153.7" stroke="#000000" stroke-width="1.2"/>
+<line x1="546.5" y1="364.6" x2="703.8" y2="179.4" stroke="#000000" stroke-width="1.0"/>
+<line x1="572.7" y1="377.4" x2="745.3" y2="219.4" stroke="#000000" stroke-width="2.4"/>
+<line x1="593.1" y1="387.8" x2="772.2" y2="251.6" stroke="#000000" stroke-width="2.3"/>
+<line x1="592.9" y1="421.8" x2="804.1" y2="299.6" stroke="#000000" stroke-width="2.1"/>
+<line x1="610.2" y1="435.5" x2="823.5" y2="336.9" stroke="#000000" stroke-width="2.0"/>
+<line x1="629.0" y1="459.1" x2="844.4" y2="390.6" stroke="#000000" stroke-width="1.8"/>
+<line x1="616.0" y1="483.8" x2="855.2" y2="431.1" stroke="#000000" stroke-width="1.6"/>
+<line x1="629.1" y1="509.6" x2="864.1" y2="488.0" stroke="#000000" stroke-width="1.5"/>
+    <g class="stk-1"><polygon points="282.1,501.3 282.2,403.1 282.8,419.1 282.6,509.0" fill="url(#b6)" stroke="#000000" stroke-width="2.0" stroke-linejoin="bevel" shape-rendering="crispEdges"/>
+<polygon points="92.8,498.6 282.1,501.3 282.6,509.0 111.4,507.3" fill="url(#b6)" stroke="#000000" stroke-width="2.0" stroke-linejoin="bevel" shape-rendering="crispEdges"/>
+<polygon points="92.8,498.6 98.0,391.9 282.2,403.1 282.1,501.3" fill="url(#b7)" stroke="#000000" stroke-width="2.0" stroke-linejoin="bevel" shape-rendering="crispEdges"/><rect x="137.3" y="424.6" width="96" height="52" fill="#000000" stroke="#ffffff" stroke-width="1.5"/><path d="M 157.3 450.6 Q 185.3 434.6 213.3 450.6 Q 185.3 466.6 157.3 450.6 Z" fill="#ffffff"/><circle cx="185.3" cy="450.6" r="6" fill="#000000"/><circle cx="183.3" cy="448.6" r="2" fill="#ffffff"/></g><g class="stk-2"><polygon points="323.0,501.6 489.0,501.6 481.6,509.3 330.4,509.3" fill="url(#b6)" stroke="#000000" stroke-width="2.0" stroke-linejoin="bevel" shape-rendering="crispEdges"/>
+<polygon points="323.0,501.6 325.0,404.6 487.0,404.6 489.0,501.6" fill="#ffffff" stroke="#000000" stroke-width="2.0" stroke-linejoin="bevel" shape-rendering="crispEdges"/><rect x="358.0" y="428.9" width="96" height="52" fill="#000000" stroke="#ffffff" stroke-width="1.5"/><ellipse cx="392.0" cy="454.9" rx="9" ry="5" fill="#ffffff"/><circle cx="392.0" cy="454.9" r="2.5" fill="#000000"/><ellipse cx="420.0" cy="454.9" rx="9" ry="5" fill="#ffffff"/><circle cx="420.0" cy="454.9" r="2.5" fill="#000000"/></g><g class="stk-1"><polygon points="529.9,501.3 529.4,509.0 529.2,419.1 529.8,403.1" fill="url(#b6)" stroke="#000000" stroke-width="2.0" stroke-linejoin="bevel" shape-rendering="crispEdges"/>
+<polygon points="529.9,501.3 719.2,498.6 700.6,507.3 529.4,509.0" fill="url(#b6)" stroke="#000000" stroke-width="2.0" stroke-linejoin="bevel" shape-rendering="crispEdges"/>
+<polygon points="529.9,501.3 529.8,403.1 714.0,391.9 719.2,498.6" fill="#ffffff" stroke="#000000" stroke-width="2.0" stroke-linejoin="bevel" shape-rendering="crispEdges"/><rect x="578.7" y="424.6" width="96" height="52" fill="#000000" stroke="#ffffff" stroke-width="1.5"/><path d="M 626.7 432.6 Q 640.7 450.6 626.7 468.6 Q 612.7 450.6 626.7 432.6 Z" fill="#ffffff"/><ellipse cx="626.7" cy="450.6" rx="2.5" ry="7" fill="#000000"/></g><g class="stk-2"><polygon points="282.1,654.3 282.2,552.5 282.8,555.6 282.6,648.7" fill="url(#b6)" stroke="#000000" stroke-width="2.0" stroke-linejoin="bevel" shape-rendering="crispEdges"/>
+<polygon points="92.8,665.6 98.0,554.4 282.2,552.5 282.1,654.3" fill="url(#b7)" stroke="#000000" stroke-width="2.0" stroke-linejoin="bevel" shape-rendering="crispEdges"/><rect x="137.3" y="583.4" width="96" height="52" fill="#000000" stroke="#ffffff" stroke-width="1.5"/><circle cx="185.3" cy="609.4" r="14" fill="none" stroke="#ffffff" stroke-width="1.5"/><circle cx="185.3" cy="609.4" r="7" fill="none" stroke="#ffffff" stroke-width="1" stroke-dasharray="2 2"/><line x1="167.3" y1="609.4" x2="203.3" y2="609.4" stroke="#ffffff" stroke-width="1"/><line x1="185.3" y1="591.4" x2="185.3" y2="627.4" stroke="#ffffff" stroke-width="1"/></g><g class="stk-1"><polygon points="323.0,652.9 325.0,552.2 487.0,552.2 489.0,652.9" fill="#ffffff" stroke="#000000" stroke-width="2.0" stroke-linejoin="bevel" shape-rendering="crispEdges"/><rect x="358.0" y="579.1" width="96" height="52" fill="#000000" stroke="#ffffff" stroke-width="1.5"/><polyline points="376.0,605.1 388.0,605.1 394.0,595.1 400.0,617.1 406.0,591.1 412.0,615.1 418.0,601.1 424.0,605.1 436.0,605.1" fill="none" stroke="#ffffff" stroke-width="2"/></g><g class="stk-2"><polygon points="529.9,654.3 529.4,648.7 529.2,555.6 529.8,552.5" fill="url(#b6)" stroke="#000000" stroke-width="2.0" stroke-linejoin="bevel" shape-rendering="crispEdges"/>
+<polygon points="529.9,654.3 529.8,552.5 714.0,554.4 719.2,665.6" fill="#ffffff" stroke="#000000" stroke-width="2.0" stroke-linejoin="bevel" shape-rendering="crispEdges"/><rect x="578.7" y="583.4" width="96" height="52" fill="#000000" stroke="#ffffff" stroke-width="1.5"/><rect x="602.7" y="597.4" width="4" height="24" fill="#ffffff"/><rect x="612.7" y="601.4" width="4" height="16" fill="#ffffff"/><rect x="622.7" y="605.4" width="4" height="8" fill="#ffffff"/><rect x="632.7" y="597.4" width="4" height="24" fill="#ffffff"/><rect x="642.7" y="601.4" width="4" height="16" fill="#ffffff"/></g>
+    <rect x="44" y="370" width="44" height="320" fill="url(#b3)" opacity="0.35" class="s-bar"/>
+  </g>
+  <rect x="44" y="370" width="724" height="320" fill="none" stroke="#000000" stroke-width="4"/>
+
+  <!-- PANEL 4: 3D DOORWAY + CREEPING FINGERS + SHADOW EYES -->
+  <g clip-path="url(#p2-c4)">
+    <rect x="44" y="706" width="354" height="372" fill="url(#b5)"/>
+    <rect x="115" y="748" width="212" height="330" fill="#000000"/>
+    <polygon points="102.8,1057.4 102.8,726.6 118.0,741.0 118.0,1043.0" fill="url(#b1)" stroke="#000000" stroke-width="2.2" stroke-linejoin="bevel" shape-rendering="crispEdges"/>
+<polygon points="74.4,1055.4 74.4,728.6 102.8,726.6 102.8,1057.4" fill="url(#b5)" stroke="#000000" stroke-width="2.2" stroke-linejoin="bevel" shape-rendering="crispEdges"/><polygon points="339.2,1057.4 324.0,1043.0 324.0,741.0 339.2,726.6" fill="url(#b4)" stroke="#000000" stroke-width="2.2" stroke-linejoin="bevel" shape-rendering="crispEdges"/>
+<polygon points="339.2,1057.4 339.2,726.6 367.6,728.6 367.6,1055.4" fill="url(#b4)" stroke="#000000" stroke-width="2.2" stroke-linejoin="bevel" shape-rendering="crispEdges"/><polygon points="76.0,742.7 366.0,742.7 353.3,755.7 88.7,755.7" fill="url(#b1)" stroke="#000000" stroke-width="2.2" stroke-linejoin="bevel" shape-rendering="crispEdges"/>
+<polygon points="76.0,742.7 76.0,712.4 366.0,712.4 366.0,742.7" fill="url(#b5)" stroke="#000000" stroke-width="2.2" stroke-linejoin="bevel" shape-rendering="crispEdges"/>
+    <!-- Hidden Eyes Peering from Inside the Dark Doorway -->
+    <g class="d-eyes">
+      <ellipse cx="204" cy="842" rx="10" ry="5" fill="#ffffff"/>
+      <circle cx="204" cy="842" r="2.5" fill="#000000"/>
+      <ellipse cx="238" cy="842" rx="10" ry="5" fill="#ffffff"/>
+      <circle cx="238" cy="842" r="2.5" fill="#000000"/>
+    </g>
+    <!-- Pale 1-Bit Fingers Gripping Doorframe -->
+    <g class="fingers">
+      <path d="M 118 898 C 148 892 172 896 188 906 C 174 912 148 910 118 912 Z" fill="#ffffff" stroke="#000000" stroke-width="2.5"/>
+      <path d="M 118 920 C 154 915 182 920 198 932 C 182 938 156 935 118 936 Z" fill="#ffffff" stroke="#000000" stroke-width="2.5"/>
+      <path d="M 118 944 C 152 940 178 946 192 958 C 178 963 152 960 118 960 Z" fill="#ffffff" stroke="#000000" stroke-width="2.5"/>
+      <path d="M 118 968 C 144 966 166 972 178 982 C 164 986 144 982 118 982 Z" fill="#ffffff" stroke="#000000" stroke-width="2.5"/>
+      <path d="M 122 904 L 170 904 M 122 928 L 180 928 M 122 952 L 174 952" stroke="#000000" stroke-width="1.5"/>
+    </g>
+  </g>
+  <rect x="44" y="706" width="354" height="372" fill="none" stroke="#000000" stroke-width="4"/>
+
+  <!-- PANEL 5: HOODED SILHOUETTE + TWIN EYES -->
+  <g clip-path="url(#p2-c5)">
+    <rect x="414" y="706" width="354" height="372" fill="#000000"/>
+    <rect x="414" y="706" width="354" height="372" fill="url(#b1)"/>
+    <path d="M 436 1082 C 444 965 478 916 526 900 C 502 828 522 762 591 756 C 660 762 680 828 656 900 C 704 916 738 965 746 1082 Z"
+          fill="#000000" stroke="#ffffff" stroke-width="2.5"/>
+    <path d="M 464 1082 C 472 982 505 936 591 930 C 677 936 710 982 718 1082 Z" fill="url(#b2)"/>
+    <ellipse cx="591" cy="874" rx="78" ry="64" fill="#000000"/>
+    
+    <g>
+      <path d="M 498 874 Q 544 833.0 590 874 Q 544 915.0 498 874 Z" fill="url(#b2)"/>
+      <path d="M 504 874 Q 544 840.0 584 874 Q 544 908.0 504 874 Z" fill="#000000"/>
+      <g clip-path="url(#p2-el)">
+        <rect x="502" y="854" width="84" height="40" fill="#ffffff"/>
+        <rect x="502" y="854" width="84" height="10.4" fill="url(#b5)"/>
+        <rect x="502" y="854" width="11.5" height="40" fill="url(#b6)"/>
+        <rect x="574.5" y="854" width="11.5" height="40" fill="url(#b6)"/>
+        <g stroke="#000000" stroke-width="1.4" fill="none">
+          <path d="M 514 872 L 530 868 L 538 875"/>
+          <path d="M 518 882 L 534 884 L 542 879"/>
+          <path d="M 574 872 L 558 868 L 550 875"/>
+          <path d="M 570 882 L 554 884 L 546 879"/>
+        </g>
+        <g class="p2-look">
+          <circle cx="544" cy="874" r="14.4" fill="#000000"/>
+          <circle cx="544" cy="874" r="11.5" fill="url(#b1)"/>
+          <circle cx="544" cy="874" r="8.9" fill="url(#b2)"/>
+          <circle cx="544" cy="874" r="6.8" fill="#000000"/>
+          <ellipse cx="539.1" cy="870.0" rx="3.5" ry="2.6" fill="#ffffff"/>
+          <circle cx="546.6" cy="877.2" r="2" fill="#ffffff"/>
+        </g>
+        <rect x="502" y="834.8" width="84" height="24.0" fill="#000000" stroke="#ffffff" stroke-width="2" class="p2-lt"/>
+        <rect x="502" y="889.2" width="84" height="24.0" fill="#000000" stroke="#ffffff" stroke-width="2" class="p2-lb"/>
+      </g>
+      <path d="M 508 874 Q 544 845.0 580 874 Q 544 903.0 508 874 Z" fill="none" stroke="#000000" stroke-width="4"/>
+      <path d="M 508 874 Q 544 845.0 580 874 Q 544 903.0 508 874 Z" fill="none" stroke="#ffffff" stroke-width="1.2"/>
+    </g>
+    
+    <g>
+      <path d="M 592 874 Q 638 833.0 684 874 Q 638 915.0 592 874 Z" fill="url(#b2)"/>
+      <path d="M 598 874 Q 638 840.0 678 874 Q 638 908.0 598 874 Z" fill="#000000"/>
+      <g clip-path="url(#p2-er)">
+        <rect x="596" y="854" width="84" height="40" fill="#ffffff"/>
+        <rect x="596" y="854" width="84" height="10.4" fill="url(#b5)"/>
+        <rect x="596" y="854" width="11.5" height="40" fill="url(#b6)"/>
+        <rect x="668.5" y="854" width="11.5" height="40" fill="url(#b6)"/>
+        <g stroke="#000000" stroke-width="1.4" fill="none">
+          <path d="M 608 872 L 624 868 L 632 875"/>
+          <path d="M 612 882 L 628 884 L 636 879"/>
+          <path d="M 668 872 L 652 868 L 644 875"/>
+          <path d="M 664 882 L 648 884 L 640 879"/>
+        </g>
+        <g class="p2-look">
+          <circle cx="638" cy="874" r="14.4" fill="#000000"/>
+          <circle cx="638" cy="874" r="11.5" fill="url(#b1)"/>
+          <circle cx="638" cy="874" r="8.9" fill="url(#b2)"/>
+          <circle cx="638" cy="874" r="6.8" fill="#000000"/>
+          <ellipse cx="633.1" cy="870.0" rx="3.5" ry="2.6" fill="#ffffff"/>
+          <circle cx="640.6" cy="877.2" r="2" fill="#ffffff"/>
+        </g>
+        <rect x="596" y="834.8" width="84" height="24.0" fill="#000000" stroke="#ffffff" stroke-width="2" class="p2-lt"/>
+        <rect x="596" y="889.2" width="84" height="24.0" fill="#000000" stroke="#ffffff" stroke-width="2" class="p2-lb"/>
+      </g>
+      <path d="M 602 874 Q 638 845.0 674 874 Q 638 903.0 602 874 Z" fill="none" stroke="#000000" stroke-width="4"/>
+      <path d="M 602 874 Q 638 845.0 674 874 Q 638 903.0 602 874 Z" fill="none" stroke="#ffffff" stroke-width="1.2"/>
+    </g>
+  </g>
+  <rect x="414" y="706" width="354" height="372" fill="none" stroke="#000000" stroke-width="4"/>
+</svg>
