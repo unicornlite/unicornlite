@@ -3,10 +3,10 @@
 This is a static GitHub Profile README repository (`unicornlite`). No application code, local build process, or test suite exists.
 
 ## Design Constraints (Crucial)
-- **Aesthetic:** All edits MUST follow the creepy, anomaly, 8-bit aesthetic defined in `PRD.md`.
-- **Colors:** STRICTLY 100% Monochrome (Pure Black `#000000`, Pure White `#FFFFFF`). **NO GREY ALLOWED.**
-- **Accents:** Only Pure Red (`#ff0000`) is allowed for specific creepy highlights/glitches.
-- **Badges:** Do not use colorful standard badges. Use flat-square, 100% monochrome badges (e.g., via `visitorbadge.io` or `shields.io` with `color=000000`).
+- **Aesthetic:** 1-bit monochrome, pixel art dithered (halftone/Bayer), retro text adventure / visual novel, suasana gelap dan misterius.
+- **Colors:** HITAM-PUTIH SAJA. Tanpa aksen warna apa pun, termasuk merah/maroon. Grayscale dipakai hanya sebagai dithering, bukan sebagai warna.
+- **Accents:** Tidak ada aksen warna. Sorotan hanya lewat kontras hitam-putih dan dithering.
+- **Badges:** Jangan buat badge sosmed (LinkedIn, X, Portfolio, Email). Tidak ada URL valid untuk itu.
 
 ## Architecture & Workflows
 - **Contribution Graph:** Powered by `abozanona/pacman-contribution-graph` (Bomberman mode) via `.github/workflows/generate-bomberman.yml`. SVGs are pushed to the `output` branch. Since the action's native output contains colors, it is forced to monochrome using a `sed` CSS filter injection (`grayscale(100%)`) inside the workflow before pushing.

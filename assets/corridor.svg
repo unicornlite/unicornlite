@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 230" width="850" height="230">
+  <defs>
+    <pattern id="cr-dither" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="4" fill="#000000"/>
+      <rect x="0" y="0" width="1" height="1" fill="#202020"/>
+      <rect x="2" y="2" width="1" height="1" fill="#202020"/>
+    </pattern>
+    <pattern id="cr-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#ffffff" stroke-width="0.8" stroke-opacity="0.12"/>
+    </pattern>
+    <pattern id="cr-scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000000" fill-opacity="0.44"/>
+    </pattern>
+
+    <linearGradient id="cr-cone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="cr-scene"><rect x="16" y="16" width="818" height="198"/></clipPath>
+    <clipPath id="cr-el"><path d="M 380 116 Q 400 102 420 116 Q 400 130 380 116 Z"/></clipPath>
+    <clipPath id="cr-er"><path d="M 430 116 Q 450 102 470 116 Q 450 130 430 116 Z"/></clipPath>
+  </defs>
+
+  <style>
+    @keyframes cr-swing {
+      0% { transform: rotate(-6deg); }
+      50% { transform: rotate(6deg); }
+      100% { transform: rotate(-6deg); }
+    }
+    .cr-lamp {
+      transform-origin: 425px 16px;
+      animation: cr-swing 5.8s ease-in-out infinite;
+    }
+
+    @keyframes cr-flicker {
+      0%, 32%, 35%, 74%, 81%, 100% { opacity: 1; }
+      33% { opacity: 0.35; }
+      75%, 79% { opacity: 0.08; }
+      80% { opacity: 0.7; }
+    }
+    .cr-walls { animation: cr-flicker 8.4s linear infinite; }
+
+    /* Sepasang Mata di Pintu Lirik Kiri-Kanan + Kedip */
+    @keyframes cr-look {
+      0%, 20% { transform: translateX(0px); }
+      26%, 48% { transform: translateX(-8px); }
+      54%, 76% { transform: translateX(8px); }
+      82%, 100% { transform: translateX(0px); }
+    }
+    .cr-p { animation: cr-look 6.6s ease-in-out infinite; }
+
+    @keyframes cr-bt { 0%, 54%, 60%, 100% { transform: translateY(0); } 57% { transform: translateY(9px); } }
+    @keyframes cr-bb { 0%, 54%, 60%, 100% { transform: translateY(0); } 57% { transform: translateY(-9px); } }
+    .cr-lt { animation: cr-bt 5.4s ease-in-out infinite; }
+    .cr-lb { animation: cr-bb 5.4s ease-in-out infinite; }
+
+    /* Mata ekstra menyala di dinding saat lampu padam */
+    @keyframes cr-shadow-eyes {
+      0%, 74.5%, 80%, 100% { opacity: 0; }
+      75.2%, 79.2% { opacity: 1; }
+    }
+    .cr-extra { animation: cr-shadow-eyes 8.4s steps(1) infinite; }
+
+    /* Jari menggerayangi kusen */
+    @keyframes cr-grip {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(-4px); }
+    }
+    @keyframes cr-grip-r {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(4px); }
+    }
+    .cg-l { animation: cr-grip 6s ease-in-out infinite; }
+    .cg-r { animation: cr-grip-r 5.4s ease-in-out infinite; }
+  </style>
+
+  <rect width="850" height="230" fill="#000000"/>
+
+  <g clip-path="url(#cr-scene)">
+    <!-- Lorong Perspektif (Terpengaruh Flicker Lampu) -->
+    <g class="cr-walls">
+      <rect x="16" y="16" width="818" height="198" fill="url(#cr-dither)"/>
+      <!-- Dinding Kiri & Kanan -->
+      <polygon points="16,16 340,56 340,192 16,214" fill="#121212"/>
+      <polygon points="16,16 340,56 340,192 16,214" fill="url(#cr-hatch)"/>
+      <polygon points="834,16 510,56 510,192 834,214" fill="#121212"/>
+      <polygon points="834,16 510,56 510,192 834,214" fill="url(#cr-hatch)"/>
+      <!-- Lantai -->
+      <polygon points="16,214 340,192 510,192 834,214" fill="#1b1b1b"/>
+
+      <!-- Garis Struktur Perspektif -->
+      <g stroke="#ffffff" stroke-opacity="0.24" stroke-width="1">
+        <line x1="16" y1="16" x2="340" y2="56"/>
+        <line x1="834" y1="16" x2="510" y2="56"/>
+        <line x1="16" y1="214" x2="340" y2="192"/>
+        <line x1="834" y1="214" x2="510" y2="192"/>
+        <!-- Panel dinding -->
+        <line x1="115" y1="28" x2="115" y2="207" stroke-opacity="0.18"/>
+        <line x1="225" y1="42" x2="225" y2="200" stroke-opacity="0.2"/>
+        <line x1="735" y1="28" x2="735" y2="207" stroke-opacity="0.18"/>
+        <line x1="625" y1="42" x2="625" y2="200" stroke-opacity="0.2"/>
+        <!-- Papan lantai -->
+        <line x1="380" y1="192" x2="220" y2="214" stroke-opacity="0.22"/>
+        <line x1="425" y1="192" x2="425" y2="214" stroke-opacity="0.22"/>
+        <line x1="470" y1="192" x2="630" y2="214" stroke-opacity="0.22"/>
+      </g>
+
+      <!-- Kusen Pintu -->
+      <rect x="340" y="56" width="170" height="136" fill="#242424" stroke="#888888" stroke-width="1.2"/>
+      <rect x="352" y="66" width="146" height="126" fill="#000000"/>
+
+      <!-- Jari Mencengkeram Kusen Kiri & Kanan -->
+      <g class="cg-l" fill="#cccccc" stroke="#000000" stroke-width="1">
+        <path d="M 353 132 L 332 135 L 353 138 Z"/>
+        <path d="M 353 141 L 328 145 L 353 147 Z"/>
+        <path d="M 353 150 L 331 154 L 353 156 Z"/>
+      </g>
+      <g class="cg-r" fill="#cccccc" stroke="#000000" stroke-width="1">
+        <path d="M 497 118 L 518 121 L 497 124 Z"/>
+        <path d="M 497 127 L 522 131 L 497 133 Z"/>
+        <path d="M 497 136 L 519 140 L 497 142 Z"/>
+      </g>
+
+      <!-- Lampu Gantung Berayun -->
+      <g class="cr-lamp">
+        <polygon points="420,52 430,52 630,214 220,214" fill="url(#cr-cone)"/>
+        <line x1="425" y1="14" x2="425" y2="44" stroke="#ffffff" stroke-width="1.4" opacity="0.8"/>
+        <rect x="421" y="43" width="8" height="6" fill="#222222" stroke="#ffffff" stroke-width="0.8"/>
+        <circle cx="425" cy="53" r="5" fill="#ffffff"/>
+      </g>
+    </g>
+
+    <!-- Sepasang Mata di Kegelapan Pintu (Tetap Nyala Bahkan Saat Lampu Padam) -->
+    <g>
+      <!-- Mata Kiri -->
+      <g clip-path="url(#cr-el)">
+        <rect x="378" y="106" width="44" height="20" fill="#ffffff"/>
+        <g class="cr-p">
+          <circle cx="400" cy="116" r="4.8" fill="#000000"/>
+          <rect x="398" y="114" width="1.6" height="1.6" fill="#ffffff"/>
+        </g>
+        <rect x="378" y="95" width="44" height="14" fill="#000000" class="cr-lt"/>
+        <rect x="378" y="123" width="44" height="14" fill="#000000" class="cr-lb"/>
+      </g>
+      <!-- Mata Kanan -->
+      <g clip-path="url(#cr-er)">
+        <rect x="428" y="106" width="44" height="20" fill="#ffffff"/>
+        <g class="cr-p">
+          <circle cx="450" cy="116" r="4.8" fill="#000000"/>
+          <rect x="448" y="114" width="1.6" height="1.6" fill="#ffffff"/>
+        </g>
+        <rect x="428" y="95" width="44" height="14" fill="#000000" class="cr-lt"/>
+        <rect x="428" y="123" width="44" height="14" fill="#000000" class="cr-lb"/>
+      </g>
+    </g>
+
+    <!-- Mata-Mata Tersembunyi Muncul di Dinding Saat Lampu Mati -->
+    <g class="cr-extra" fill="#ffffff">
+      <ellipse cx="148" cy="112" rx="8" ry="3.5"/><circle cx="148" cy="112" r="1.5" fill="#000000"/>
+      <ellipse cx="172" cy="115" rx="8" ry="3.5"/><circle cx="172" cy="115" r="1.5" fill="#000000"/>
+      <ellipse cx="678" cy="96" rx="8" ry="3.5"/><circle cx="678" cy="96" r="1.5" fill="#000000"/>
+      <ellipse cx="702" cy="93" rx="8" ry="3.5"/><circle cx="702" cy="93" r="1.5" fill="#000000"/>
+      <ellipse cx="264" cy="154" rx="6" ry="2.8"/><circle cx="264" cy="154" r="1.2" fill="#000000"/>
+      <ellipse cx="282" cy="154" rx="6" ry="2.8"/><circle cx="282" cy="154" r="1.2" fill="#000000"/>
+    </g>
+  </g>
+
+  <!-- Frame, Brackets & Scanlines -->
+  <rect x="14" y="14" width="822" height="202" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+  <path d="M 26 42 L 26 26 L 42 26 M 808 26 L 824 26 L 824 42 M 26 188 L 26 204 L 42 204 M 808 204 L 824 204 L 824 188"
+        fill="none" stroke="#ffffff" stroke-width="2"/>
+  <rect x="14" y="14" width="822" height="202" fill="url(#cr-scan)" pointer-events="none"/>
+</svg>

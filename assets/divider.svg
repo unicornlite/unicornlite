@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 68" width="850" height="68">
+  <defs>
+    <pattern id="dv-dither" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="4" fill="#000000"/>
+      <rect x="0" y="0" width="1" height="1" fill="#202020"/>
+      <rect x="2" y="2" width="1" height="1" fill="#202020"/>
+    </pattern>
+    <pattern id="dv-scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000000" fill-opacity="0.45"/>
+    </pattern>
+    <clipPath id="dv-eye">
+      <path d="M 375 34 Q 425 14 475 34 Q 425 54 375 34 Z"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    @keyframes dv-look {
+      0%, 15%   { transform: translateX(0px); }
+      20%, 42%  { transform: translateX(-22px); }
+      48%, 70%  { transform: translateX(22px); }
+      76%, 100% { transform: translateX(0px); }
+    }
+    .dv-p { animation: dv-look 4.8s ease-in-out infinite; }
+
+    @keyframes dv-bt { 0%, 60%, 66%, 100% { transform: translateY(0); } 63% { transform: translateY(11px); } }
+    @keyframes dv-bb { 0%, 60%, 66%, 100% { transform: translateY(0); } 63% { transform: translateY(-11px); } }
+    .dv-t { animation: dv-bt 5.2s ease-in-out infinite; }
+    .dv-b { animation: dv-bb 5.2s ease-in-out infinite; }
+
+    @keyframes dv-dash {
+      0% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: -40; }
+    }
+    .dv-line-l { stroke-dasharray: 8 4 2 4 18 4; animation: dv-dash 2.2s linear infinite; }
+    .dv-line-r { stroke-dasharray: 8 4 2 4 18 4; animation: dv-dash 2.2s linear infinite reverse; }
+
+    @keyframes dv-blink-dot {
+      0%, 45%, 100% { opacity: 0.9; }
+      50%, 85% { opacity: 0.15; }
+    }
+    .d1 { animation: dv-blink-dot 1.9s steps(1) infinite; }
+    .d2 { animation: dv-blink-dot 2.7s steps(1) infinite 0.5s; }
+  </style>
+
+  <rect width="850" height="68" fill="#000000"/>
+  <rect width="850" height="68" fill="url(#dv-dither)"/>
+  <rect x="14" y="10" width="822" height="48" fill="none" stroke="#ffffff" stroke-width="1.2"/>
+
+  <!-- Garis Sinyal Kiri & Kanan -->
+  <g stroke="#ffffff" fill="none">
+    <line x1="36" y1="34" x2="352" y2="34" stroke-width="1.2" opacity="0.6" class="dv-line-l"/>
+    <line x1="498" y1="34" x2="814" y2="34" stroke-width="1.2" opacity="0.6" class="dv-line-r"/>
+    <!-- Notch kecil -->
+    <line x1="120" y1="26" x2="120" y2="42" stroke-width="1" opacity="0.4"/>
+    <line x1="240" y1="28" x2="240" y2="40" stroke-width="1" opacity="0.4"/>
+    <line x1="610" y1="28" x2="610" y2="40" stroke-width="1" opacity="0.4"/>
+    <line x1="730" y1="26" x2="730" y2="42" stroke-width="1" opacity="0.4"/>
+  </g>
+
+  <!-- Indikator Kotak Kedip -->
+  <rect x="26" y="31" width="6" height="6" fill="#ffffff" class="d1"/>
+  <rect x="818" y="31" width="6" height="6" fill="#ffffff" class="d2"/>
+
+  <!-- Mata Kecil Tengah (Default TERBUKA) -->
+  <g>
+    <g clip-path="url(#dv-eye)">
+      <rect x="370" y="20" width="110" height="28" fill="#eeeeee"/>
+      <g class="dv-p">
+        <circle cx="425" cy="34" r="9" fill="#080808"/>
+        <circle cx="425" cy="34" r="4" fill="#000000"/>
+        <rect x="422" y="31" width="2.2" height="2.2" fill="#ffffff"/>
+      </g>
+      <rect x="370" y="12" width="110" height="12" fill="#000000" stroke="#ffffff" stroke-width="1.2" class="dv-t"/>
+      <rect x="370" y="44" width="110" height="12" fill="#000000" stroke="#ffffff" stroke-width="1.2" class="dv-b"/>
+    </g>
+    <path d="M 375 34 Q 425 14 475 34 Q 425 54 375 34 Z" fill="none" stroke="#ffffff" stroke-width="1.8"/>
+  </g>
+
+  <rect x="14" y="10" width="822" height="48" fill="url(#dv-scan)" pointer-events="none"/>
+</svg>
