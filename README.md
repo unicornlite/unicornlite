@@ -12,7 +12,7 @@
   <img src="./assets/cctv_grid.svg" alt="CCTV" width="100%" />
 </div>
 
-> **DOES:** pembuatan website, tugas, dan tools
+> **DOES:** Jasa pembuatan website, tugas, dan tools digital
 
 <div align="center">
   <img src="./assets/divider.svg" alt="---" width="100%" />
